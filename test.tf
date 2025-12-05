@@ -8,7 +8,7 @@ terraform {
 }
 
 provider "google" {
-  project = "YOUR_PROJECT_ID"
+  project = "qwiklabs-gcp-01-6485804483f8"
   region  = "us-east1"
   zone    = "us-east1-b"
 }
