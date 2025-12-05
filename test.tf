@@ -9,8 +9,8 @@ terraform {
 
 provider "google" {
   project = "qwiklabs-gcp-01-6485804483f8"
-  region  = "us-east1"
-  zone    = "us-east1-b"
+  region  = "us-central1"
+  zone    = "us-central1-a"
 }
 
 resource "google_compute_instance" "vm" {
